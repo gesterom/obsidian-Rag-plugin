@@ -1,0 +1,8 @@
+{
+  "id": "chatbot-plugin",
+  "name": "RAG Chatbot",
+  "version": "0.1.0",
+  "author": "Gesterom",
+  "description": "A chatbot plugin using embeddings.",
+  "main": "main.js"
+}
